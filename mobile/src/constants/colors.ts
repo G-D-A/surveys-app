@@ -1,0 +1,23 @@
+// Цвета приложения в одном месте
+export const colors = {
+  primary: "#2563eb",
+  primarySoft: "#eef2ff",
+  background: "#f3f4f6",
+  surface: "#ffffff",
+  text: "#111111",
+  textSecondary: "#444444",
+  textSubtle: "#555555",
+  textMuted: "#666666",
+  textFaint: "#888888",
+  border: "#d1d5db",
+  borderStrong: "#9ca3af",
+  track: "#e5e7eb",
+  danger: "#b00020",
+  dangerSoft: "#fdecea",
+  dangerText: "#7a1020",
+  success: "#166534",
+  star: "#f59e0b",
+  starOff: "#d1d5db",
+  onPrimary: "#ffffff",
+  shadow: "#000000",
+} as const;
